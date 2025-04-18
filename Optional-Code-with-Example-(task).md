@@ -86,3 +86,86 @@ public static String safeDivide(Integer a, Integer b){
 }
 
 ```
+
+# ✅ Task 4: Nested Optional (Bonus)
+## 🧾 Description:
+### User class आहे:
+```java
+class User {
+    private Optional<Address> address;
+    // getter, setter
+}
+```
+```java
+class Address {
+    private Optional<String> city;
+    // getter, setter
+}
+```
+### एक method लिहा जी User पासून city मिळवते:
+
+### जर user, address, किंवा city मधील कुठलीही value missing असेल, तर "City not available" return करावी.
+
+## 🔧 Signature:
+
+```java
+
+public static String getCityFromUser(Optional<User> userOpt)
+```
+## 🎯 Hints:
+
+* flatMap()
+
+* map()
+
+* orElse()
+
+
+```java
+
+
+public static String getCityFromUser(Optional<User> userOpt){
+                  
+       
+                       
+                   return  userOpt.map(User::getAddress)
+                                  .map(Address::getCity)
+                                  .orElse("City not available");
+
+}
+```
+
+# ✅ Bonus Task 5: Optional vs Null Handling
+## 🧾 Description:
+एकाच function साठी दोन version तयार करा:
+
+पारंपरिक null check वापरून
+
+Optional वापरून
+
+Function चे काम: एक string input घ्या, जर ती uppercase मध्ये असेल, तर ती print करा, अन्यथा काहीच करू नका.
+
+### 🔧 Signature:
+
+```java
+
+public static void printIfUpperCaseTraditional(String input)
+public static void printIfUpperCaseOptional(String input)
+```
+
+
+```java
+
+public static void printIfUpperCaseTraditional(String input){
+
+  if(input != null && input.equals(input.toUpperCase())){
+        System.out.println(input);
+   }
+
+}
+public static void printIfUpperCaseOptional(String input){
+     Optional.ofNullable(input).filter(input -> input.equals(input.toUpperCase()) ).ifPresent( input -> System.out.println(input));
+}
+```
+
+
