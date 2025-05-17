@@ -76,5 +76,27 @@ It prevents the program from crashing.
 We use try, catch, finally, and throw keywords for exception handling.
 It helps to write safe and reliable code.
 ```
+# Q: What is Exception Handling in Java?
+```java
+Exception handling is used to handle runtime errors in Java.
+It prevents the program from crashing.
+We use try, catch, finally, and throw keywords for exception handling.
+It helps to write safe and reliable code.
+```
+# Q: What is the Collection Framework in Java?
+```java
+The Java Collection Framework provides ready-made data structures to store and manage data.
+It includes interfaces like List, Set, and Map.
+It helps in easy handling of data like searching, sorting, insertion, and deletion.
+Common classes are ArrayList, HashSet, LinkedList, HashMap, etc.
+```
+ # Q: What is the difference between Array and ArrayList?
 
+- Array has a fixed size, but ArrayList is dynamic — it can grow or shrink.
+
+- Array can store both primitives and objects, whereas ArrayList stores only objects (wrapper classes for primitives).
+
+- ArrayList provides built-in methods like add(), remove(), etc., which makes it more flexible.
+
+- Arrays are usually faster, but less flexible.
 
